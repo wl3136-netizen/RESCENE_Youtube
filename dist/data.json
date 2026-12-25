@@ -1,6 +1,1337 @@
 {
-  "updatedAt": "2026-12-24T23:14:33.973652Z",
+  "updatedAt": "2026-12-25T06:56:10.698103Z",
   "videos": [
+    {
+      "id": "HINm2W3GuAA",
+      "title": "261225 리센느 제나 직캠 RESCENE ZENA Fancam#리센느 #제나 #제나직캠 #아이돌직캠 #무대직캠",
+      "channelTitle": "​K-FOCUS 케이포커스 | 아이돌 직캠",
+      "publishedAt": "2026-12-25T06:54:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/HINm2W3GuAA/hqdefault.jpg",
+      "durationSeconds": 14,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "tQMQJz1ox8Q",
+      "title": "아무도 궁금해하지 않을 거라던 미나미의 무대 뒤",
+      "channelTitle": "별서사",
+      "publishedAt": "2026-12-25T06:41:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/tQMQJz1ox8Q/hqdefault.jpg",
+      "durationSeconds": 54,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "WRNQ2u6IPqQ",
+      "title": "미나미 믿고 산 딸기우유 원이 입맛엔 몇 등일까",
+      "channelTitle": "설렘뿌",
+      "publishedAt": "2026-12-25T06:40:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/WRNQ2u6IPqQ/hqdefault.jpg",
+      "durationSeconds": 14,
+      "format": "short",
+      "tags": [
+        "#미나미",
+        "#원이"
+      ]
+    },
+    {
+      "id": "MfPLGnVWQ3k",
+      "title": "고윤정 불렀는데 왜 제나가 돌아봐ㅋㅋㅋ",
+      "channelTitle": "치즈냥미남이",
+      "publishedAt": "2026-12-25T06:37:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/MfPLGnVWQ3k/hqdefault.jpg",
+      "durationSeconds": 27,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "CcxFiqNwEGE",
+      "title": "리센느빵 구했어요!",
+      "channelTitle": "큐릉",
+      "publishedAt": "2026-12-25T06:36:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/CcxFiqNwEGE/hqdefault.jpg",
+      "durationSeconds": 42,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "uQrTUSuNvHI",
+      "title": "주안동보안관 #원샷컴퍼니 #원이 #남캠 #야방 #술먹방 #주안 #부천 #부평 #인천 #k팝 #스카프아저씨 #비어방송",
+      "channelTitle": "[원샷]한빈7",
+      "publishedAt": "2026-12-25T06:34:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/uQrTUSuNvHI/hqdefault.jpg",
+      "durationSeconds": 0,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "ri-2usF7jMQ",
+      "title": "산타가 없어서 삐진 제나 #제나 #까엉 #리센느 #rescene",
+      "channelTitle": "IDOLCATCHUP",
+      "publishedAt": "2026-12-25T06:33:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/ri-2usF7jMQ/hqdefault.jpg",
+      "durationSeconds": 8,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "lsf_eeai5mI",
+      "title": "리센느, 올해 멜론 좋아요 1위 (약 269만 개, 아티스트 40팀 기준) #리센느 #with #rescene #원이 #리브 #미나미 #메이 #제나",
+      "channelTitle": "리센느 하루",
+      "publishedAt": "2026-12-25T06:28:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/lsf_eeai5mI/hqdefault.jpg",
+      "durationSeconds": 13,
+      "format": "short",
+      "tags": [
+        "#메이",
+        "#원이",
+        "#제나"
+      ]
+    },
+    {
+      "id": "Nvm5BNStZF0",
+      "title": "너 어떤 집 갈래? #리즈 #미나미",
+      "channelTitle": "하츄인데왜숭",
+      "publishedAt": "2026-12-25T06:25:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/Nvm5BNStZF0/hqdefault.jpg",
+      "durationSeconds": 19,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "yIL3QqN8-pE",
+      "title": "(Advanced Piano) RESCENE (리센느) - LOVE ATTACK",
+      "channelTitle": "Funguypiano",
+      "publishedAt": "2026-12-25T06:25:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/yIL3QqN8-pE/hqdefault.jpg",
+      "durationSeconds": 185,
+      "format": "long",
+      "tags": [
+        "#리센느"
+      ]
+    },
+    {
+      "id": "T8ZC3sNEAOk",
+      "title": "미나미가 언니 자리 걸고 붙더니 #방과후설렘 #미나미",
+      "channelTitle": "세모이",
+      "publishedAt": "2026-12-25T06:05:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/T8ZC3sNEAOk/hqdefault.jpg",
+      "durationSeconds": 35,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "BnykM58PlPo",
+      "title": "공주로 살기 힘들다더니 자꾸 예쁘냐는 원이 '리센느'",
+      "channelTitle": "리마인덕",
+      "publishedAt": "2026-12-25T06:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/BnykM58PlPo/hqdefault.jpg",
+      "durationSeconds": 14,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "uFrqJur44xE",
+      "title": "보고 배운 그 선배 앞에서, 김채원·미나미 #김채원 #미나미",
+      "channelTitle": "연예파파",
+      "publishedAt": "2026-12-25T06:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/uFrqJur44xE/hqdefault.jpg",
+      "durationSeconds": 22,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "cRjL1IBKxUE",
+      "title": "주차하다 속마음이 새어 나온 리센느 원이 ㅋㅋㅋ",
+      "channelTitle": "뉴순이",
+      "publishedAt": "2026-12-25T06:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/cRjL1IBKxUE/hqdefault.jpg",
+      "durationSeconds": 72,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "fkGGPbb6fkQ",
+      "title": "261220 리센느 [ 만향 : 사진전 ] #제나 #ZENA",
+      "channelTitle": "Gotorope",
+      "publishedAt": "2026-12-25T06:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/fkGGPbb6fkQ/hqdefault.jpg",
+      "durationSeconds": 117,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "pqU2M36GHf0",
+      "title": "'잠깐일까 봐 무서워' 249만 '안원잘부' 휴방에 쏟아진 4만 댓글… 하루 만에 뒤집힌 리센느 원이 긴급 회동의 진실",
+      "channelTitle": "셀럽포착",
+      "publishedAt": "2026-12-25T06:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/pqU2M36GHf0/hqdefault.jpg",
+      "durationSeconds": 569,
+      "format": "long",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "CB_VsPr0fdM",
+      "title": "화면이 꺼진 가요대전 주문 무대 그래도 미나미 고음은 남았다",
+      "channelTitle": "너는 나의 별",
+      "publishedAt": "2026-12-25T06:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/CB_VsPr0fdM/hqdefault.jpg",
+      "durationSeconds": 20,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "InPKC3t_bjU",
+      "title": "가요대전에서 주문 고음을 두 키 올려 부른 미나미",
+      "channelTitle": "케이팝팬튜브",
+      "publishedAt": "2026-12-25T06:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/InPKC3t_bjU/hqdefault.jpg",
+      "durationSeconds": 26,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "0R7T17BUZNw",
+      "title": "시상식에서 울컥한 줄 알았던 리브, 뒤늦게 밝힌 눈물의 진짜 이유 #리센느 #리브",
+      "channelTitle": "만년과장",
+      "publishedAt": "2026-12-25T06:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/0R7T17BUZNw/hqdefault.jpg",
+      "durationSeconds": 47,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "0aJkkAbzYLY",
+      "title": "창법 연구 많이 한 듯한 세 명 (이서, 규진, 미나미)",
+      "channelTitle": "아이소",
+      "publishedAt": "2026-12-25T05:57:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/0aJkkAbzYLY/hqdefault.jpg",
+      "durationSeconds": 33,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "NiLac_FIzUk",
+      "title": "미나미 ‘날 위한 이별’ 보컬 리뷰｜’95 MBC 서울가요제의 꽃",
+      "channelTitle": "최원석 k-pop vocal coach",
+      "publishedAt": "2026-12-25T05:56:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/NiLac_FIzUk/hqdefault.jpg",
+      "durationSeconds": 57,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "ftt4UqvG4Gk",
+      "title": "버려진 줄 알았던 원이 PD, 소속사 부탁을 거절한 건 본인이었다 #shorts",
+      "channelTitle": "고양이 살려",
+      "publishedAt": "2026-12-25T05:55:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/ftt4UqvG4Gk/hqdefault.jpg",
+      "durationSeconds": 55,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "tsoQFihMt_4",
+      "title": "20살 된다는 메이 아이스크림 다 흘리고 다님!!",
+      "channelTitle": "좀보소",
+      "publishedAt": "2026-12-25T05:47:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/tsoQFihMt_4/hqdefault.jpg",
+      "durationSeconds": 42,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "ZBYzQy0HbKA",
+      "title": "유재석 “뭔가 울컥할 정도” 리센느 미나미가 홀로 부른 〈날 위한 이별〉, '95 서울가요제 최고인기스타상",
+      "channelTitle": "연예 한 컷",
+      "publishedAt": "2026-12-25T05:36:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZBYzQy0HbKA/hqdefault.jpg",
+      "durationSeconds": 35,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "TRLRQfMKEL4",
+      "title": "김채원의 '미나미 씨' 한마디에 거실이 뒤집혔다… 4년 눈물로 써 내려간 리센느 미나미의 'Bambi' 성덕 기적",
+      "channelTitle": "셀럽튜브온",
+      "publishedAt": "2026-12-25T05:30:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/TRLRQfMKEL4/hqdefault.jpg",
+      "durationSeconds": 671,
+      "format": "long",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "FDGT1d8NrLg",
+      "title": "[원이] 가요대전 크리스마스 무대에서 춤추다 활짝 웃은 원이 #shorts",
+      "channelTitle": "직캠픽",
+      "publishedAt": "2026-12-25T05:30:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/FDGT1d8NrLg/hqdefault.jpg",
+      "durationSeconds": 17,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "NqWTq4y22OA",
+      "title": "\"죄송합니다\"부터 배운 소녀, 5년 뒤 그 방송사 시상식 MC로 선다 #리센느 #미나미",
+      "channelTitle": "리센느발사대",
+      "publishedAt": "2026-12-25T05:27:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/NqWTq4y22OA/hqdefault.jpg",
+      "durationSeconds": 58,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "FA7k7ArKOVE",
+      "title": "‘인형 뒤에서’ 캐롤 부르며 등장한 리센느 2026 크리스마스 인사 #리센느 #RESCENE",
+      "channelTitle": "쎈둥이",
+      "publishedAt": "2026-12-25T05:22:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/FA7k7ArKOVE/hqdefault.jpg",
+      "durationSeconds": 111,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "ppj2a1_cLQg",
+      "title": "30주년 가요대전 생방송 중 3초 암전? 끝까지 찢은 미나미·규진·이서",
+      "channelTitle": "케이팝 언더독 | K팝·중소돌 리포트",
+      "publishedAt": "2026-12-25T05:16:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/ppj2a1_cLQg/hqdefault.jpg",
+      "durationSeconds": 32,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "07CLOKQWrcU",
+      "title": "어거 디게 조음!𐙚 #리센느#리브",
+      "channelTitle": "잇쵸",
+      "publishedAt": "2026-12-25T05:11:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/07CLOKQWrcU/hqdefault.jpg",
+      "durationSeconds": 21,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "qMvmF82Yqgo",
+      "title": "가요대전에서 무대 잘하고 비주얼 미친 리센느 제나 Perfect Man 2026 SBS 가요대전 #리센느 #제나 #RESCENE #가요대전 #SBS가요대전 #shorts",
+      "channelTitle": "덕질포착",
+      "publishedAt": "2026-12-25T05:11:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/qMvmF82Yqgo/hqdefault.jpg",
+      "durationSeconds": 15,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "K5WGlCTpXQ4",
+      "title": "거제에 '리센느 원이 거리' 생길까? 🌊🎶 옥포 시작길·거제면 꿈길 추진 소식 총정리 #거제도 #리센느 #원이",
+      "channelTitle": "거제올거제",
+      "publishedAt": "2026-12-25T05:09:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/K5WGlCTpXQ4/hqdefault.jpg",
+      "durationSeconds": 13,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "zPBEoU6Pqtc",
+      "title": "단발이 되어버린 까엉이 #리센느 #제나 #까엉이",
+      "channelTitle": "부리부리김까엉",
+      "publishedAt": "2026-12-25T05:07:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/zPBEoU6Pqtc/hqdefault.jpg",
+      "durationSeconds": 33,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "IyB5-uK6eUc",
+      "title": "리센느가 신화 ‘퍼펙트맨’을 부르자 일어난 일… 하루 만에 100만",
+      "channelTitle": "언더독스토리",
+      "publishedAt": "2026-12-25T05:05:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/IyB5-uK6eUc/hqdefault.jpg",
+      "durationSeconds": 517,
+      "format": "long",
+      "tags": [
+        "#리센느"
+      ]
+    },
+    {
+      "id": "Ft8-MyAHx04",
+      "title": "방송에서 5초 꺼졌던 가요대전 '주문', 공식 영상에서 찾았다 #이서 #규진 #미나미 #가요대전",
+      "channelTitle": "연예데스크",
+      "publishedAt": "2026-12-25T05:02:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ft8-MyAHx04/hqdefault.jpg",
+      "durationSeconds": 16,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "vK4Qe_lQFU4",
+      "title": "미나미의 허락을 기다리는 사진의 정체",
+      "channelTitle": "피코 라이브",
+      "publishedAt": "2026-12-25T05:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/vK4Qe_lQFU4/hqdefault.jpg",
+      "durationSeconds": 16,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "QawsPRzk-iY",
+      "title": "친오빠 군대 간 리센느 제나의 현실 여동생 반응 ㅋㅋ",
+      "channelTitle": "아이돌알려줄개",
+      "publishedAt": "2026-12-25T05:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/QawsPRzk-iY/hqdefault.jpg",
+      "durationSeconds": 29,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "WvzcaiRcYn0",
+      "title": "리브 눈물의 진짜 이유와 못 나갔던 장면들 | 리센느 원이 채널 미공개 모음",
+      "channelTitle": "셀럽짤",
+      "publishedAt": "2026-12-25T05:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/WvzcaiRcYn0/hqdefault.jpg",
+      "durationSeconds": 396,
+      "format": "long",
+      "tags": [
+        "#리브",
+        "#메이",
+        "#원이"
+      ]
+    },
+    {
+      "id": "1h29MJHE_Rw",
+      "title": "원이 사주에 물이 0개, 그런데 고향이 거제 | 리센느 원이 2027년 운세",
+      "channelTitle": "FPEC",
+      "publishedAt": "2026-12-25T04:57:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/1h29MJHE_Rw/hqdefault.jpg",
+      "durationSeconds": 38,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "uGSVnB58cHM",
+      "title": "다이소 리센느 카사베르디깡🎅🏻🎄 #리센느#리마인#안원잘부#카사베르디#크리스마스#메리크리스마스#원이#제나#미나미#리브#메이#트리#추천#추천떠라#떡상#떡상기원#알고리즘떠라",
+      "channelTitle": "윤프",
+      "publishedAt": "2026-12-25T04:55:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/uGSVnB58cHM/hqdefault.jpg",
+      "durationSeconds": 50,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "KOBdeIP0k-Y",
+      "title": "왜 리브가 2명?? 큰리브 작은리브 구나!!",
+      "channelTitle": "엔터소식통",
+      "publishedAt": "2026-12-25T04:45:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/KOBdeIP0k-Y/hqdefault.jpg",
+      "durationSeconds": 17,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "7A0zrxf0dec",
+      "title": "메이가 빌려 입은 원이 바지에서 나온 만 원 💸",
+      "channelTitle": "숏바나나",
+      "publishedAt": "2026-12-25T04:43:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/7A0zrxf0dec/hqdefault.jpg",
+      "durationSeconds": 22,
+      "format": "short",
+      "tags": [
+        "#메이",
+        "#원이"
+      ]
+    },
+    {
+      "id": "lFzYAB5wu-A",
+      "title": "크리스마스 인사 전한 리센느 미나미",
+      "channelTitle": "미나밈어록",
+      "publishedAt": "2026-12-25T04:42:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/lFzYAB5wu-A/hqdefault.jpg",
+      "durationSeconds": 20,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "XYXVEbod84c",
+      "title": "리센느 리브가 갑자기 센터에 선 이유 | 현장 직캠",
+      "channelTitle": "향기나는리센느",
+      "publishedAt": "2026-12-25T04:42:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/XYXVEbod84c/hqdefault.jpg",
+      "durationSeconds": 30,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "rXjj1OPEM4E",
+      "title": "【RESCENE】中字 - Minami、Liv和Zena重開直播前的小插曲 官方直播回放 241020",
+      "channelTitle": "招財柒",
+      "publishedAt": "2026-12-25T04:39:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/rXjj1OPEM4E/hqdefault.jpg",
+      "durationSeconds": 11,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "iWl1eZoqvrE",
+      "title": "미나미님 염색!!#리센느#미나미#권블루#이비스페인트",
+      "channelTitle": "kwon-blue",
+      "publishedAt": "2026-12-25T04:32:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/iWl1eZoqvrE/hqdefault.jpg",
+      "durationSeconds": 54,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "dWpdmvH3cvc",
+      "title": "리센르 원이 학창시절 일진설이 나오자 중학교 담임이 직접 내민 증거 #리센느 #원이 #shorts",
+      "channelTitle": "진짜스토리",
+      "publishedAt": "2026-12-25T04:28:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/dWpdmvH3cvc/hqdefault.jpg",
+      "durationSeconds": 44,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "Wty7L86NZQI",
+      "title": "리센느🤍'원이' 크리스마스에 휴일 반납하고 나타나겠다는 원이",
+      "channelTitle": "산기거",
+      "publishedAt": "2026-12-25T04:28:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/Wty7L86NZQI/hqdefault.jpg",
+      "durationSeconds": 55,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "xR8SBMtVQ58",
+      "title": "이 광, 뭘 섞었길래? 리센느 미나미의 VDL 속광 조합",
+      "channelTitle": "콩쥐픽",
+      "publishedAt": "2026-12-25T04:26:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/xR8SBMtVQ58/hqdefault.jpg",
+      "durationSeconds": 12,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "N-SgnODNuGE",
+      "title": "18살까지 데뷔 못 하면 돌아가겠다던 미나미, 일본까지 찾아온 사람은? #리센느",
+      "channelTitle": "하푸챌린지",
+      "publishedAt": "2026-12-25T04:24:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/N-SgnODNuGE/hqdefault.jpg",
+      "durationSeconds": 122,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "a4poiEg3AIU",
+      "title": "미나미는 팀 내 역할이 뭐라 생각해? 나 완전 천재잖아 ㅋㅋ #shorts #리센느 #RESCENE #미나미",
+      "channelTitle": "비쵸비",
+      "publishedAt": "2026-12-25T04:22:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/a4poiEg3AIU/hqdefault.jpg",
+      "durationSeconds": 10,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "hamWhjOj5Pg",
+      "title": "RESCENE 2027 시그❤️🐹 #리마인 #리센느 #까엉이 #제나 #2027 #시즌그리팅",
+      "channelTitle": "킴빵꾸💩🍀",
+      "publishedAt": "2026-12-25T04:22:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/hamWhjOj5Pg/hqdefault.jpg",
+      "durationSeconds": 82,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "WTQ4C5daFC4",
+      "title": "리센느 원이 미나미 초대석 파이리 닮은꼴에 스튜디오 초토화 #Shorts",
+      "channelTitle": "나 혼자만 도파민업",
+      "publishedAt": "2026-12-25T04:15:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/WTQ4C5daFC4/hqdefault.jpg",
+      "durationSeconds": 46,
+      "format": "short",
+      "tags": [
+        "#미나미",
+        "#원이"
+      ]
+    },
+    {
+      "id": "ihexf6FOpIU",
+      "title": "베스트커플상 후보 원이 #리센느 #RESCENE",
+      "channelTitle": "핫큐",
+      "publishedAt": "2026-12-25T04:15:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/ihexf6FOpIU/hqdefault.jpg",
+      "durationSeconds": 21,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "8BeGsG0Y5nI",
+      "title": "입만 열면 구수해지는 리센느 사투리 #리센느 #제나 #원이 #사투리",
+      "channelTitle": "리센느모음",
+      "publishedAt": "2026-12-25T04:13:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/8BeGsG0Y5nI/hqdefault.jpg",
+      "durationSeconds": 52,
+      "format": "short",
+      "tags": [
+        "#원이",
+        "#제나"
+      ]
+    },
+    {
+      "id": "nfBLQpkhvac",
+      "title": "나랑 놀거면 손 씻고 나오라옹 #우르렁구리 #메이 #cat #집사일상 #고양이",
+      "channelTitle": "우르렁구리",
+      "publishedAt": "2026-12-25T04:10:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/nfBLQpkhvac/hqdefault.jpg",
+      "durationSeconds": 23,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "jIkjUzgvFrQ",
+      "title": "미나미 주문-MIROTIC 무대 컷",
+      "channelTitle": "르센느 아니고 리센느",
+      "publishedAt": "2026-12-25T04:08:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/jIkjUzgvFrQ/hqdefault.jpg",
+      "durationSeconds": 60,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "QtlyTs-LFyA",
+      "title": "리센느 스페셜무대중 미나미의 인이어가 사라진이유",
+      "channelTitle": "돌픽갤러리",
+      "publishedAt": "2026-12-25T04:02:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/QtlyTs-LFyA/hqdefault.jpg",
+      "durationSeconds": 15,
+      "format": "short",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "P0Aht41EOSM",
+      "title": "1일 2영 #원이 #파이리 #첫눈 #크리스마스 #알고리즘 #알고리즘떠라 #관리자님잘생겼어요",
+      "channelTitle": "완두콩",
+      "publishedAt": "2026-12-25T04:01:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/P0Aht41EOSM/hqdefault.jpg",
+      "durationSeconds": 13,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "B9oSn4Bi71E",
+      "title": "일본에서 결국 제대로 터진 리브의 미모",
+      "channelTitle": "하남자",
+      "publishedAt": "2026-12-25T04:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/B9oSn4Bi71E/hqdefault.jpg",
+      "durationSeconds": 168,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "GL3DQGZto9M",
+      "title": "리센느 메이 입덕할 수밖에 없는 순간 TOP 7 #shorts",
+      "channelTitle": "뜨기전고정좀",
+      "publishedAt": "2026-12-25T03:58:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/GL3DQGZto9M/hqdefault.jpg",
+      "durationSeconds": 58,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "yhSm3UbJops",
+      "title": "모두 메리크리스마스 !! #원이 #파이리 #프나 #프로미스나인 #하얀그리움 #크리스마스 #좋아요댓글",
+      "channelTitle": "완두콩",
+      "publishedAt": "2026-12-25T03:53:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/yhSm3UbJops/hqdefault.jpg",
+      "durationSeconds": 40,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "eeniYZnjN14",
+      "title": "제나 삑사리 나자마자 1초 만에 반주 꺼버린 리센느 리브 ㅋㅋ",
+      "channelTitle": "아이돌알려줄개",
+      "publishedAt": "2026-12-25T03:51:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/eeniYZnjN14/hqdefault.jpg",
+      "durationSeconds": 30,
+      "format": "short",
+      "tags": [
+        "#리브",
+        "#제나"
+      ]
+    },
+    {
+      "id": "o9XtQdurP-U",
+      "title": "참견쟁이 #cat #고양이 #집사일상 #우르렁구리 #메이",
+      "channelTitle": "우르렁구리",
+      "publishedAt": "2026-12-25T03:45:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/o9XtQdurP-U/hqdefault.jpg",
+      "durationSeconds": 24,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "u2MI9kaqbsk",
+      "title": "리센느 생얼 1위가 위험하다 ㄷㄷㄷ#리센느#리브#미나미#메이",
+      "channelTitle": "스타최고",
+      "publishedAt": "2026-12-25T03:34:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/u2MI9kaqbsk/hqdefault.jpg",
+      "durationSeconds": 10,
+      "format": "short",
+      "tags": [
+        "#리브",
+        "#메이"
+      ]
+    },
+    {
+      "id": "QiifAqYq9Bs",
+      "title": "제나빵 #리센느 #빵 #깡",
+      "channelTitle": "버터입니다",
+      "publishedAt": "2026-12-25T03:32:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/QiifAqYq9Bs/hqdefault.jpg",
+      "durationSeconds": 49,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "PplDdOmi_oc",
+      "title": "눈물 나오는 노래 검색 들킨 제나 #rescene #리센느 #shorts",
+      "channelTitle": "아이돌모먼트",
+      "publishedAt": "2026-12-25T03:30:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/PplDdOmi_oc/hqdefault.jpg",
+      "durationSeconds": 35,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "RpSDLa20ZM0",
+      "title": "#리센느 #원이 #리브 #미나미 #메이 #제나 #리마인 #그리팅 #막내 #귀여움 #쇼츠 #시즌",
+      "channelTitle": "시간",
+      "publishedAt": "2026-12-25T03:30:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/RpSDLa20ZM0/hqdefault.jpg",
+      "durationSeconds": 35,
+      "format": "short",
+      "tags": [
+        "#리브",
+        "#메이",
+        "#원이",
+        "#제나"
+      ]
+    },
+    {
+      "id": "kGSX9Er9Qpc",
+      "title": "룸메이트가 푼 메이 퀴즈… 10개 중 몇 개 맞혔을까? #리센느 #메이 #제나",
+      "channelTitle": "딥캐치",
+      "publishedAt": "2026-12-25T03:30:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/kGSX9Er9Qpc/hqdefault.jpg",
+      "durationSeconds": 41,
+      "format": "short",
+      "tags": [
+        "#메이",
+        "#제나"
+      ]
+    },
+    {
+      "id": "YLn_SjBYyJc",
+      "title": "마지막 순서였던 리브의 '화이팅' 직전 한마디 #리센느",
+      "channelTitle": "wamuvex",
+      "publishedAt": "2026-12-25T03:30:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/YLn_SjBYyJc/hqdefault.jpg",
+      "durationSeconds": 31,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "KYgb0H2S-cc",
+      "title": "리브 'With' 홀리데이 엔딩 표정, 개졸귀 #리센느 #리브 #Shorts",
+      "channelTitle": "리브입덕노트",
+      "publishedAt": "2026-12-25T03:16:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/KYgb0H2S-cc/hqdefault.jpg",
+      "durationSeconds": 28,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "WHBO5jQANlc",
+      "title": "이서 (IVE) x 규진 (NMIXX) x 미나미 (RESCENE) - 주문 - MIROTIC (원곡: 동방신기) (2008) #2026SBS가요대전",
+      "channelTitle": "SBS Entertainment",
+      "publishedAt": "2026-12-25T03:15:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/WHBO5jQANlc/hqdefault.jpg",
+      "durationSeconds": 168,
+      "format": "short",
+      "tags": [
+        "#리센느"
+      ]
+    },
+    {
+      "id": "rfM6H45zNPI",
+      "title": "#제나",
+      "channelTitle": "하린",
+      "publishedAt": "2026-12-25T03:14:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/rfM6H45zNPI/hqdefault.jpg",
+      "durationSeconds": 10,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "onLuHbPVMbo",
+      "title": "방금 한 말도 태연하게 뒤집어 버리는 경주 막내 리센느 제나ㅋㅋ",
+      "channelTitle": "럽이슈",
+      "publishedAt": "2026-12-25T03:14:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/onLuHbPVMbo/hqdefault.jpg",
+      "durationSeconds": 154,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "Rmk9legUSU8",
+      "title": "미역국 대신 마라탕부터 스포 실수까지 리브 생일 라이브 모음",
+      "channelTitle": "리센느타임",
+      "publishedAt": "2026-12-25T03:07:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/Rmk9legUSU8/hqdefault.jpg",
+      "durationSeconds": 59,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "YwCTR5F6VMI",
+      "title": "원이님 염색!!#권블루#리센느#원이#이비스페인트",
+      "channelTitle": "kwon-blue",
+      "publishedAt": "2026-12-25T03:05:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/YwCTR5F6VMI/hqdefault.jpg",
+      "durationSeconds": 62,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "KRtk3kCxRow",
+      "title": "제나님 염색!!#리센느#제나#권블루#이비스페인트",
+      "channelTitle": "kwon-blue",
+      "publishedAt": "2026-12-25T03:02:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/KRtk3kCxRow/hqdefault.jpg",
+      "durationSeconds": 59,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "C_5Je4nOXww",
+      "title": "처음 먹은 홍어 맛은? 눈물로 답한 리센느 원이ㅋㅋ #리센느 #원이",
+      "channelTitle": "이슈쇼츠",
+      "publishedAt": "2026-12-25T03:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/C_5Je4nOXww/hqdefault.jpg",
+      "durationSeconds": 29,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "vVYe-l3ebkk",
+      "title": "💝리브는🎄크리스마스🎁선물이다🎅🏻",
+      "channelTitle": "LIVDAYᡣ𐭩",
+      "publishedAt": "2026-12-25T03:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/vVYe-l3ebkk/hqdefault.jpg",
+      "durationSeconds": 72,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "JEVHMBHlPPY",
+      "title": "소리 질러 흉내 내는 리브",
+      "channelTitle": "르센느 리센느",
+      "publishedAt": "2026-12-25T03:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/JEVHMBHlPPY/hqdefault.jpg",
+      "durationSeconds": 59,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "EFCrjXh05-s",
+      "title": "리센느 원이, 액셀을 '후진'이라 답한 무면허가 열한 달 뒤 같은 사진 앞에서 한 대답",
+      "channelTitle": "오늘도 원이",
+      "publishedAt": "2026-12-25T03:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/EFCrjXh05-s/hqdefault.jpg",
+      "durationSeconds": 530,
+      "format": "long",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "H_q23Gxzk1E",
+      "title": "제나 크리스마스 염색",
+      "channelTitle": "람휴롱",
+      "publishedAt": "2026-12-25T03:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/H_q23Gxzk1E/hqdefault.jpg",
+      "durationSeconds": 37,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "YrT7Zt2mMR8",
+      "title": "리센느 제나, 단체사진에서 딱 걸린 꼼수",
+      "channelTitle": "오늘의리센느",
+      "publishedAt": "2026-12-25T03:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/YrT7Zt2mMR8/hqdefault.jpg",
+      "durationSeconds": 18,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "aKlOHf9THeM",
+      "title": "[리센느] 일본드라마 매니아 원이 센빠이 스키데스 #리센느 #원이 #미나미 #제나 #리브 #메이 #안녕하세요원이입니다잘부탁드립니다",
+      "channelTitle": "웃돌픽",
+      "publishedAt": "2026-12-25T03:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/aKlOHf9THeM/hqdefault.jpg",
+      "durationSeconds": 18,
+      "format": "short",
+      "tags": [
+        "#리브",
+        "#메이",
+        "#제나"
+      ]
+    },
+    {
+      "id": "8Dz7xFbmCog",
+      "title": "리센느 제나의 'With' 무대",
+      "channelTitle": "도리",
+      "publishedAt": "2026-12-25T03:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/8Dz7xFbmCog/hqdefault.jpg",
+      "durationSeconds": 24,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "1lplrn-CZW4",
+      "title": "[Special Clip] RESCENE (리센느) 2026 크리스마스 인사ㅣChristmas Message 💌",
+      "channelTitle": "RESCENE",
+      "publishedAt": "2026-12-25T02:59:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/1lplrn-CZW4/hqdefault.jpg",
+      "durationSeconds": 92,
+      "format": "short",
+      "tags": [
+        "#리센느"
+      ]
+    },
+    {
+      "id": "X168QqylAYE",
+      "title": "2036년 톱스타 원이? 사흘 만에 890만 회를 넘긴 #리센느 #원이",
+      "channelTitle": "진짜스토리",
+      "publishedAt": "2026-12-25T02:58:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/X168QqylAYE/hqdefault.jpg",
+      "durationSeconds": 45,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "tCqVPJyzBNE",
+      "title": "살롱드립 49편 중, 리센느는 몇 등? #리센느 #with #rescene #원이 #리브 #미나미 #메이 #제나",
+      "channelTitle": "리센느 하루",
+      "publishedAt": "2026-12-25T02:55:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/tCqVPJyzBNE/hqdefault.jpg",
+      "durationSeconds": 18,
+      "format": "short",
+      "tags": [
+        "#리브",
+        "#제나"
+      ]
+    },
+    {
+      "id": "wIcLaeQxxuY",
+      "title": "다들 울었는데 리센느 리브 본인은 아니라고 함",
+      "channelTitle": "케이돌돌",
+      "publishedAt": "2026-12-25T02:54:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/wIcLaeQxxuY/hqdefault.jpg",
+      "durationSeconds": 27,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "JjEpuusJxrQ",
+      "title": "🍇 #메이 # 구독부탁합니다 원이#미나미#제나#리브#리센느#리마인#행운계#연이_내꾸",
+      "channelTitle": "효원",
+      "publishedAt": "2026-12-25T02:50:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/JjEpuusJxrQ/hqdefault.jpg",
+      "durationSeconds": 7,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "MByfLaXkylU",
+      "title": "그 크리스마스",
+      "channelTitle": "미남이",
+      "publishedAt": "2026-12-25T02:41:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/MByfLaXkylU/hqdefault.jpg",
+      "durationSeconds": 28,
+      "format": "short",
+      "tags": [
+        "#제나"
+      ]
+    },
+    {
+      "id": "JBHR5H05XQ4",
+      "title": "메리크리스마스! #리센느 #호빵 #띠부실 #원이 #리브 #미나미 #메이 #제나 #구독 #좋아요 #댓글 #슈체링",
+      "channelTitle": "슈체링",
+      "publishedAt": "2026-12-25T02:38:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/JBHR5H05XQ4/hqdefault.jpg",
+      "durationSeconds": 50,
+      "format": "short",
+      "tags": [
+        "#리브",
+        "#메이"
+      ]
+    },
+    {
+      "id": "IH-5dkK_W3I",
+      "title": "숨만 쉬면 조롱 까엉이 제나 놀리는 메이",
+      "channelTitle": "메이데이",
+      "publishedAt": "2026-12-25T02:36:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/IH-5dkK_W3I/hqdefault.jpg",
+      "durationSeconds": 30,
+      "format": "short",
+      "tags": [
+        "#메이",
+        "#제나"
+      ]
+    },
+    {
+      "id": "hAQ0faVWLgU",
+      "title": "리브의 보컬이 아쉬운 이유 메이가 직접 재연해버림 ㅋㅋ #리센느 #메이 #리센느메이",
+      "channelTitle": "두근두근숏",
+      "publishedAt": "2026-12-25T02:23:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/hAQ0faVWLgU/hqdefault.jpg",
+      "durationSeconds": 11,
+      "format": "short",
+      "tags": [
+        "#리브",
+        "#메이"
+      ]
+    },
+    {
+      "id": "yxIFNvSFAC0",
+      "title": "이것도 올해였어? 미•이란 전쟁부터 리센느까지 ➡️ 뉴스쇼 연말총결산🔥ㅣ김준일의 BAD 야호~★ | 김준일 박순봉 하효진",
+      "channelTitle": "박성태의 뉴스쇼",
+      "publishedAt": "2026-12-25T02:15:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/yxIFNvSFAC0/hqdefault.jpg",
+      "durationSeconds": 2249,
+      "format": "long",
+      "tags": [
+        "#리센느"
+      ]
+    },
+    {
+      "id": "uhju6WNkXi4",
+      "title": "메리 크리스마스 # 리센느 # 리마인 # 리브# 메이# 제나# 원이# 미나미# 알고리즘떠라",
+      "channelTitle": "유나",
+      "publishedAt": "2026-12-25T02:15:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/uhju6WNkXi4/hqdefault.jpg",
+      "durationSeconds": 58,
+      "format": "short",
+      "tags": [
+        "#리브",
+        "#메이"
+      ]
+    },
+    {
+      "id": "Eb7LfphXmgc",
+      "title": "LEESEO x KYUJIN x MINAMI(이서 x 규진 x 미나미) -  주문 (MIROTIC) (원곡 : 동방신기) (2008)",
+      "channelTitle": "SBSKPOP X INKIGAYO",
+      "publishedAt": "2026-12-25T02:09:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/Eb7LfphXmgc/hqdefault.jpg",
+      "durationSeconds": 168,
+      "format": "short",
+      "tags": [
+        "#리센느"
+      ]
+    },
+    {
+      "id": "iRpJsDbGns4",
+      "title": "리센느 리브 댓글에 108배 자주 나온 말은? 팬 댓글 26만 개 연관어 지도",
+      "channelTitle": "[data-viz 빅스타] Bigxtar",
+      "publishedAt": "2026-12-25T02:01:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/iRpJsDbGns4/hqdefault.jpg",
+      "durationSeconds": 36,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "DPyBLg-HWtY",
+      "title": "리센느 메이가 꼴찌로 뽑은 젤리를 미나미가 바로 집어 간 이유",
+      "channelTitle": "셀럽템채집소",
+      "publishedAt": "2026-12-25T02:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/DPyBLg-HWtY/hqdefault.jpg",
+      "durationSeconds": 22,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "9kOrzU92_ak",
+      "title": "원이가 만난 미나미의 옛 단짝",
+      "channelTitle": "눈길채집",
+      "publishedAt": "2026-12-25T02:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/9kOrzU92_ak/hqdefault.jpg",
+      "durationSeconds": 336,
+      "format": "long",
+      "tags": [
+        "#미나미"
+      ]
+    },
+    {
+      "id": "e0K17NiLso4",
+      "title": "리센느의 청춘을 담은 2027 시그 [PAGES OF YOUTH] 언박싱 🤍 구성품·특전 모음 #리센느 #RESCENE #시즌그리팅 #언박싱 #원이 #리브 #미나미 #메이 #제나",
+      "channelTitle": "미꾸랄찌",
+      "publishedAt": "2026-12-25T02:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/e0K17NiLso4/hqdefault.jpg",
+      "durationSeconds": 91,
+      "format": "short",
+      "tags": [
+        "#리브",
+        "#메이"
+      ]
+    },
+    {
+      "id": "-9tcVJHKZas",
+      "title": "리센느 학교에 가다 — 다시 쓰는 프로필",
+      "channelTitle": "내가 보려고 만든 에브리메이",
+      "publishedAt": "2026-12-25T01:59:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/-9tcVJHKZas/hqdefault.jpg",
+      "durationSeconds": 174,
+      "format": "short",
+      "tags": [
+        "#리브",
+        "#메이"
+      ]
+    },
+    {
+      "id": "9JhGL70SZlo",
+      "title": "Merry christmas Liv #rescene #리브 #리센느 #liv",
+      "channelTitle": "Sohka",
+      "publishedAt": "2026-12-25T01:26:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/9JhGL70SZlo/hqdefault.jpg",
+      "durationSeconds": 12,
+      "format": "short",
+      "tags": [
+        "#리브"
+      ]
+    },
+    {
+      "id": "1oIktOOtr1Q",
+      "title": "2026 MBC 가요대제전, 리센느 3명이 서는 2개 특별 무대 #리센느  #rescene #메이 #제나 #원이 #kpop #아이브",
+      "channelTitle": "행복하자",
+      "publishedAt": "2026-12-25T01:16:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/1oIktOOtr1Q/hqdefault.jpg",
+      "durationSeconds": 28,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "K14JYiFn2yA",
+      "title": "리센느 with 교차 편집 (제나,리브,메이,미나미(원이 영상을 못넣었음ㅠㅠ))",
+      "channelTitle": "{ᯓ𐙚 Shiro_log 𓍯𓂃𓈒𓂂𓏸} ",
+      "publishedAt": "2026-12-25T01:05:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/K14JYiFn2yA/hqdefault.jpg",
+      "durationSeconds": 30,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "LjmTAM0-bSs",
+      "title": "자기만 빼고 라방 켠 멤버들을 본 메이",
+      "channelTitle": "아리플",
+      "publishedAt": "2026-12-25T00:51:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/LjmTAM0-bSs/hqdefault.jpg",
+      "durationSeconds": 19,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "ORE-Vt8xelo",
+      "title": "메이사랑단 모여라~~~",
+      "channelTitle": "쿄비",
+      "publishedAt": "2026-12-25T00:35:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/ORE-Vt8xelo/hqdefault.jpg",
+      "durationSeconds": 25,
+      "format": "short",
+      "tags": [
+        "#메이"
+      ]
+    },
+    {
+      "id": "xKxR52mumBc",
+      "title": "[4K] 261224 리센느 원이 'Perfect Man' 직캠 | RESCENE WONI FOCUS FANCAM | 2026 SBS GAYO DAEJEON 30TH",
+      "channelTitle": "onward.",
+      "publishedAt": "2026-12-25T00:20:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/xKxR52mumBc/hqdefault.jpg",
+      "durationSeconds": 155,
+      "format": "short",
+      "tags": [
+        "#원이"
+      ]
+    },
+    {
+      "id": "8SIDPBO9PdE",
+      "title": "미나미 주문 고음에 난리 난 해외 댓글창",
+      "channelTitle": "리센느 입덕저장소",
+      "publishedAt": "2026-12-24T23:15:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/8SIDPBO9PdE/hqdefault.jpg",
+      "durationSeconds": 24,
+      "format": "short",
+      "tags": [
+        "#리센느"
+      ]
+    },
     {
       "id": "aNnlt0Pj9og",
       "title": "리브 'Perfect Man' 잘생김 폭발, 엔딩 미소 #리센느 #리브 #Shorts",
@@ -1100,1345 +2431,6 @@
       "format": "short",
       "tags": [
         "#미나미"
-      ]
-    },
-    {
-      "id": "aU3XckOvu2c",
-      "title": "동방신기 주문 고음 이게 리센느 미나미였다고..?",
-      "channelTitle": "미모불시착",
-      "publishedAt": "2026-12-24T15:15:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/aU3XckOvu2c/hqdefault.jpg",
-      "durationSeconds": 31,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "5kgr7M2j_Hk",
-      "title": "킬링파트 찢고 온 쇠맛 미나미 #rescene",
-      "channelTitle": "내도파민",
-      "publishedAt": "2026-12-24T15:15:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/5kgr7M2j_Hk/hqdefault.jpg",
-      "durationSeconds": 21,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "-xNicsuWFLo",
-      "title": "언니들만 촬영 가고 혼자 남은 막내가 '메이야!' 한마디에 무너진 순간 #리센느 #메이 #리브",
-      "channelTitle": "리센느발사대",
-      "publishedAt": "2026-12-24T15:15:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/-xNicsuWFLo/hqdefault.jpg",
-      "durationSeconds": 40,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#메이"
-      ]
-    },
-    {
-      "id": "RuG5FwYrFc8",
-      "title": "메이 피셜, 리트와 메트는 이미 친구☀️  #리센느 #rescene #리마인 #리센느메이",
-      "channelTitle": "홀리센느",
-      "publishedAt": "2026-12-24T15:15:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/RuG5FwYrFc8/hqdefault.jpg",
-      "durationSeconds": 52,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "EC0KxcT5V1k",
-      "title": "안무 안 외워져 울었다던 미나미, 생방송 화면이 꺼졌다",
-      "channelTitle": "뜨그브라이슈",
-      "publishedAt": "2026-12-24T15:15:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/EC0KxcT5V1k/hqdefault.jpg",
-      "durationSeconds": 61,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "fW-2b6tJoI0",
-      "title": "잔망원이 부활 #원이 #리센느 #sbs가요대전 #가요대전",
-      "channelTitle": "IDOLCATCHUP",
-      "publishedAt": "2026-12-24T15:15:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/fW-2b6tJoI0/hqdefault.jpg",
-      "durationSeconds": 13,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "lFnDK5LCVuE",
-      "title": "크리스마스 특집 4탄 ! #리센느 #ive #메이 #슬라임 #더뮤즈 #kpop #twice",
-      "channelTitle": "서연",
-      "publishedAt": "2026-12-24T15:13:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/lFnDK5LCVuE/hqdefault.jpg",
-      "durationSeconds": 24,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "Fe9uC3YKY18",
-      "title": "크리스마스 특집 3탄 ! #리센느 #ive #메이 #슬라임 #더뮤즈",
-      "channelTitle": "서연",
-      "publishedAt": "2026-12-24T15:13:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/Fe9uC3YKY18/hqdefault.jpg",
-      "durationSeconds": 27,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "8XGx69ZZl5Q",
-      "title": "크리스마스 특집 2탄 ! #리센느 #ive #메이 #슬라임 #더뮤즈 #kpop #리마인 #twice #리브 #아이브",
-      "channelTitle": "서연",
-      "publishedAt": "2026-12-24T15:12:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/8XGx69ZZl5Q/hqdefault.jpg",
-      "durationSeconds": 49,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "wcre2wbCQhw",
-      "title": "크리스마스 특집 #리센느 #ive #더뮤즈 #슬라임 #리마인 #kpop #리브 #메이 #메이 #아이브 #미나미 #ㅊㅊ",
-      "channelTitle": "서연",
-      "publishedAt": "2026-12-24T15:12:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/wcre2wbCQhw/hqdefault.jpg",
-      "durationSeconds": 41,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#메이"
-      ]
-    },
-    {
-      "id": "qcovIgL829k",
-      "title": "회이팅 #미나미 #규진 #이서",
-      "channelTitle": "산소같은원이",
-      "publishedAt": "2026-12-24T15:02:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/qcovIgL829k/hqdefault.jpg",
-      "durationSeconds": 9,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "aTMLhImydrk",
-      "title": "메이 크리스마스 🎄 #리센느 #with #rescene #원이 #리브 #미나미 #메이 #제나",
-      "channelTitle": "리센느 하루",
-      "publishedAt": "2026-12-24T15:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/aTMLhImydrk/hqdefault.jpg",
-      "durationSeconds": 10,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#메이",
-        "#미나미",
-        "#원이",
-        "#제나"
-      ]
-    },
-    {
-      "id": "MkE7Gn5JPP4",
-      "title": "카트 먼저 밀어야지",
-      "channelTitle": "르센느 리센느",
-      "publishedAt": "2026-12-24T15:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/MkE7Gn5JPP4/hqdefault.jpg",
-      "durationSeconds": 49,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "t42CIp2IE3I",
-      "title": "안무 때문에 처음 울었다는 미나미 가요대전 무대 수준",
-      "channelTitle": "원데이슈",
-      "publishedAt": "2026-12-24T14:54:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/t42CIp2IE3I/hqdefault.jpg",
-      "durationSeconds": 57,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "P3w8f7PkC6c",
-      "title": "제나는 바뀐게없는데?",
-      "channelTitle": "미나민트",
-      "publishedAt": "2026-12-24T14:50:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/P3w8f7PkC6c/hqdefault.jpg",
-      "durationSeconds": 16,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "FZhgdi2Fuis",
-      "title": "리브제나 매콤소세지호빵 리센느 띠부씰 랜덤깡 원이 기원 1일차",
-      "channelTitle": "먹는거리뷰합니더",
-      "publishedAt": "2026-12-24T14:45:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/FZhgdi2Fuis/hqdefault.jpg",
-      "durationSeconds": 24,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "U-hKcndvzZ4",
-      "title": "미나미 대상(?) #미나미 #김간지 #이선민",
-      "channelTitle": "포져의 관심사",
-      "publishedAt": "2026-12-24T14:45:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/U-hKcndvzZ4/hqdefault.jpg",
-      "durationSeconds": 59,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "dkOkZgzWNFM",
-      "title": "진짜 무대를 찢어버린 미나미의 주문(Mirotic) #리센느 #rescene",
-      "channelTitle": "쩔지",
-      "publishedAt": "2026-12-24T14:41:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/dkOkZgzWNFM/hqdefault.jpg",
-      "durationSeconds": 22,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "aeUdZgIVFGg",
-      "title": "안원잘부 햇살메이 다이어리 선물 받아 신난 리마인 청년 #언박싱 #리센느 #메이",
-      "channelTitle": "윤하트 YUN HART",
-      "publishedAt": "2026-12-24T14:40:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/aeUdZgIVFGg/hqdefault.jpg",
-      "durationSeconds": 53,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "Cc7X5A8DDMw",
-      "title": "미나미가 동방신기 주문 고음파트를 찢었다 #리센느 #미나미",
-      "channelTitle": "핫이슈 저장소",
-      "publishedAt": "2026-12-24T14:39:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/Cc7X5A8DDMw/hqdefault.jpg",
-      "durationSeconds": 17,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "VxxwK34shRs",
-      "title": "거제 야호 하던 미나미 어디 갔어?",
-      "channelTitle": "1분스팟",
-      "publishedAt": "2026-12-24T14:30:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/VxxwK34shRs/hqdefault.jpg",
-      "durationSeconds": 19,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "X4mTMr4rvxo",
-      "title": "[4K]261224 리센느 미나미 퍼펙트맨 cover  직캠 (RESCENE MINAMI FANCAM) ｜ @가요대전",
-      "channelTitle": "𝙔𝙐𝘽𝙄𝙆𝙄𝙍𝙄",
-      "publishedAt": "2026-12-24T14:22:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/X4mTMr4rvxo/hqdefault.jpg",
-      "durationSeconds": 135,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "G6QOk2ov7h8",
-      "title": "원이 엔딩 🥺",
-      "channelTitle": "원아지 wonaji",
-      "publishedAt": "2026-12-24T14:20:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/G6QOk2ov7h8/hqdefault.jpg",
-      "durationSeconds": 26,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "p61VqAqYHp4",
-      "title": "제나 다리 한번 잘못 만지면 생기는 일 ㅋㅋㅋ",
-      "channelTitle": "리센느비밀일기",
-      "publishedAt": "2026-12-24T14:18:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/p61VqAqYHp4/hqdefault.jpg",
-      "durationSeconds": 18,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "XW_fVhxeZx0",
-      "title": "261224 리센느 원이 SBS 가요대전 엔딩",
-      "channelTitle": "원아지 wonaji",
-      "publishedAt": "2026-12-24T14:18:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/XW_fVhxeZx0/hqdefault.jpg",
-      "durationSeconds": 96,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "7L4Y93Xo3pg",
-      "title": "원이 얼굴이 짤렸어여어러랋🥹",
-      "channelTitle": "잇쵸",
-      "publishedAt": "2026-12-24T14:18:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/7L4Y93Xo3pg/hqdefault.jpg",
-      "durationSeconds": 16,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "2c3URW5N0Hs",
-      "title": "리브 쌩얼 모먼트 ㅋㅋ #리센느 #리브 #shorts",
-      "channelTitle": "원이셋넷",
-      "publishedAt": "2026-12-24T14:17:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/2c3URW5N0Hs/hqdefault.jpg",
-      "durationSeconds": 65,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "-xkmEunwqck",
-      "title": "리센느 리더 원이가 데뷔하기도 전에 그만두려고 했던 이유",
-      "channelTitle": "메스코리아",
-      "publishedAt": "2026-12-24T14:15:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/-xkmEunwqck/hqdefault.jpg",
-      "durationSeconds": 313,
-      "format": "long",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "ZiNe8cWYiUg",
-      "title": "[ 리센느 ] 라잌원이",
-      "channelTitle": "미 나 미",
-      "publishedAt": "2026-12-24T14:11:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZiNe8cWYiUg/hqdefault.jpg",
-      "durationSeconds": 56,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "CzjZfRPKk3c",
-      "title": "탈락한 날 알게 된 진심, 열세 살의 리센느 제나 #리센느 #제나 #shorts",
-      "channelTitle": "K스타위키",
-      "publishedAt": "2026-12-24T14:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/CzjZfRPKk3c/hqdefault.jpg",
-      "durationSeconds": 49,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "gQY6SNUWahw",
-      "title": "리센느 l 시상식 눈물의 진실? 결국 드러난 리브의 고백",
-      "channelTitle": "행복급행",
-      "publishedAt": "2026-12-24T14:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/gQY6SNUWahw/hqdefault.jpg",
-      "durationSeconds": 64,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "6vMFkuuTMsU",
-      "title": "A scribble drawn out of boredom. #roblox #메이",
-      "channelTitle": "메이",
-      "publishedAt": "2026-12-24T13:58:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/6vMFkuuTMsU/hqdefault.jpg",
-      "durationSeconds": 9,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "EJUoTEoMHbg",
-      "title": "[4K] 261224 'MIROTIC (주문)' 미나미 리센느 MINAMI RESCENE | SBS 가요대전 (직캠 Fancam)",
-      "channelTitle": "원아지 wonaji",
-      "publishedAt": "2026-12-24T13:55:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/EJUoTEoMHbg/hqdefault.jpg",
-      "durationSeconds": 164,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "2RtsRd5Irqg",
-      "title": "[4K원이캠] 261224 가요대전 리센느 퍼펙트맨 #원이 #리센느",
-      "channelTitle": "산소같은원이",
-      "publishedAt": "2026-12-24T13:43:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/2RtsRd5Irqg/hqdefault.jpg",
-      "durationSeconds": 153,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "I-xo2eN0glc",
-      "title": "리센느 원이  남의 집에서 주인 행세하면 생기는 일#리센느 #원이 #미나미 #안원잘부 #오이쉬에",
-      "channelTitle": "MOAday",
-      "publishedAt": "2026-12-24T13:40:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/I-xo2eN0glc/hqdefault.jpg",
-      "durationSeconds": 14,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "EqG__ow9Qu0",
-      "title": "리센느 다이소 포카 깡 #리센느 #원이 #리브 #미나미 #메이 #제나 #포카 #깡 # #관리자님추천뜨게해주세요 #추천 #알고리즘",
-      "channelTitle": "깅베리",
-      "publishedAt": "2026-12-24T13:37:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/EqG__ow9Qu0/hqdefault.jpg",
-      "durationSeconds": 39,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#메이",
-        "#원이"
-      ]
-    },
-    {
-      "id": "mALSDz3Pkjs",
-      "title": "상상도 못한 리브의 졸음 방지법 😂 #리센느 #원이 #RESCENE #아이돌",
-      "channelTitle": "AAU_우리센느",
-      "publishedAt": "2026-12-24T13:33:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/mALSDz3Pkjs/hqdefault.jpg",
-      "durationSeconds": 17,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#원이"
-      ]
-    },
-    {
-      "id": "aHXK0uu4nxA",
-      "title": "리센느 제나가 어린 시절 받았던 손인사, 그리고 몇 년 뒤 경주에서 생긴 일",
-      "channelTitle": "별서사",
-      "publishedAt": "2026-12-24T13:31:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/aHXK0uu4nxA/hqdefault.jpg",
-      "durationSeconds": 33,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "bITByEXDaFo",
-      "title": "SBS가요대전 춤 스포한 리센느 리브, 저녁 본무대에서 정체 공개 #리센느 #가요대전",
-      "channelTitle": "이거볼레옹",
-      "publishedAt": "2026-12-24T13:24:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/bITByEXDaFo/hqdefault.jpg",
-      "durationSeconds": 16,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "S_KRlkf44iM",
-      "title": "원이한테 애교부리는 제나 ㅋㅋ #RESCENE #리센느",
-      "channelTitle": "리센느어택",
-      "publishedAt": "2026-12-24T13:13:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/S_KRlkf44iM/hqdefault.jpg",
-      "durationSeconds": 8,
-      "format": "short",
-      "tags": [
-        "#리센느",
-        "#제나"
-      ]
-    },
-    {
-      "id": "3RZMYI5Kq6A",
-      "title": "메이 700  #rescene #리센느 #원이 #리브 #미나미 #메이 #제나 #크리스마스 #캐롤 #MVP #존박",
-      "channelTitle": "코끼리사줘서고마워",
-      "publishedAt": "2026-12-24T13:13:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/3RZMYI5Kq6A/hqdefault.jpg",
-      "durationSeconds": 18,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#메이",
-        "#원이",
-        "#제나"
-      ]
-    },
-    {
-      "id": "HvPvYZm50GY",
-      "title": "리센느 06즈 핫걸이 되려다 현타온 이유ㅋㅋ 어때요? 저 핫걸이죠?",
-      "channelTitle": "랭킹홍",
-      "publishedAt": "2026-12-24T13:09:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/HvPvYZm50GY/hqdefault.jpg",
-      "durationSeconds": 30,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "xFhRJ7n1dPs",
-      "title": "가요대전 원이 음색머야? #리센느",
-      "channelTitle": "희야의 리센느 Vlog",
-      "publishedAt": "2026-12-24T13:09:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/xFhRJ7n1dPs/hqdefault.jpg",
-      "durationSeconds": 34,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "I3lTznyCRIs",
-      "title": "제나한테 대실망한 메이 #리센느",
-      "channelTitle": "갸루 야호~",
-      "publishedAt": "2026-12-24T13:09:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/I3lTznyCRIs/hqdefault.jpg",
-      "durationSeconds": 31,
-      "format": "short",
-      "tags": [
-        "#메이",
-        "#제나"
-      ]
-    },
-    {
-      "id": "zZgW3qt3s1c",
-      "title": "점점 더 예뻐지는 메이 레전드ㅋㅋ TOP5｜리센느 메이 모먼트",
-      "channelTitle": "유머챱챱",
-      "publishedAt": "2026-12-24T13:07:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/zZgW3qt3s1c/hqdefault.jpg",
-      "durationSeconds": 45,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "DoZVhmXWh2Q",
-      "title": "261224 가요대전 뛰는 게 귀여운 리부",
-      "channelTitle": "크리스마스리브",
-      "publishedAt": "2026-12-24T13:04:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/DoZVhmXWh2Q/hqdefault.jpg",
-      "durationSeconds": 5,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "zVE6IiWCAAA",
-      "title": "261224 가요대전 리센느 perfet man",
-      "channelTitle": "크리스마스리브",
-      "publishedAt": "2026-12-24T13:02:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/zVE6IiWCAAA/hqdefault.jpg",
-      "durationSeconds": 155,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#메이"
-      ]
-    },
-    {
-      "id": "3hgQPeU_gqw",
-      "title": "드디어 나왔다, 리센느 산타!!",
-      "channelTitle": "리센느마인",
-      "publishedAt": "2026-12-24T13:00:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/3hgQPeU_gqw/hqdefault.jpg",
-      "durationSeconds": 14,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "KiwOWdsf3ww",
-      "title": "리센느 원이 이름에 진땀 뺀 오승환에게 벌어진 일ㄷㄷ",
-      "channelTitle": "야구짤츠",
-      "publishedAt": "2026-12-24T12:58:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/KiwOWdsf3ww/hqdefault.jpg",
-      "durationSeconds": 28,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "Kt0dgrJneeQ",
-      "title": "최애 소개서 #리센느 #kpop #관리자님잘생겼어요 #떡상기원 #추천추천추천추천추천추천추천추천추천추천 #리브",
-      "channelTitle": "치즈냥이징",
-      "publishedAt": "2026-12-24T12:53:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/Kt0dgrJneeQ/hqdefault.jpg",
-      "durationSeconds": 9,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "rcxYTzthJVM",
-      "title": "2026년 가장 자켓 멋지게 던진 아이돌 #리센느 #미나미 #원이 #리브 #제나 #메이",
-      "channelTitle": "포져의 관심사",
-      "publishedAt": "2026-12-24T12:51:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/rcxYTzthJVM/hqdefault.jpg",
-      "durationSeconds": 17,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "oxBbd06uuDo",
-      "title": "홍어 먹은 원이 #리센느 #안원잘부 #원이 #미나미 #리브 #메이 #제나 #팬튜브 #fyp",
-      "channelTitle": "🎀윤이 asmr🎀",
-      "publishedAt": "2026-12-24T12:47:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/oxBbd06uuDo/hqdefault.jpg",
-      "durationSeconds": 31,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#원이"
-      ]
-    },
-    {
-      "id": "sAPJpQBXmW0",
-      "title": "메이를 잘 모르는 제나 #rescene #리센느 #메이 #제나",
-      "channelTitle": "리센느도감",
-      "publishedAt": "2026-12-24T12:45:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/sAPJpQBXmW0/hqdefault.jpg",
-      "durationSeconds": 40,
-      "format": "short",
-      "tags": [
-        "#메이",
-        "#제나"
-      ]
-    },
-    {
-      "id": "INaGaBQ73Hw",
-      "title": "챌린지를 찍기도 전에 귀여움 한도 초과된 예나, 제나, 메이",
-      "channelTitle": "피코 라이브",
-      "publishedAt": "2026-12-24T12:45:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/INaGaBQ73Hw/hqdefault.jpg",
-      "durationSeconds": 16,
-      "format": "short",
-      "tags": [
-        "#메이",
-        "#제나"
-      ]
-    },
-    {
-      "id": "veEmUbAVlEg",
-      "title": "CU 제나의 불닭마요참치 삼각김밥 띠부씰 깡! #rescene #리센느 #제나 #오이씨유 #삼각김밥 #CU #띠부씰 #삼김",
-      "channelTitle": "40대 리마인",
-      "publishedAt": "2026-12-24T12:42:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/veEmUbAVlEg/hqdefault.jpg",
-      "durationSeconds": 59,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "EBmzkt2wZo0",
-      "title": "틀린 안무 하루 만에 고쳐 온 원이",
-      "channelTitle": "미녀픽",
-      "publishedAt": "2026-12-24T12:36:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/EBmzkt2wZo0/hqdefault.jpg",
-      "durationSeconds": 14,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "GPLU5qBZXko",
-      "title": "리센느(RESCENE) 리브(Liv)&미나미(Minami)&제나(Zena)-Always Remember Us This Way",
-      "channelTitle": "엽떡리브",
-      "publishedAt": "2026-12-24T12:30:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/GPLU5qBZXko/hqdefault.jpg",
-      "durationSeconds": 205,
-      "format": "long",
-      "tags": [
-        "#리브",
-        "#제나"
-      ]
-    },
-    {
-      "id": "sAsf3VUt5Hw",
-      "title": "메이에 대해 아는게 없는 까엉이 ㅋㅋ #리센느",
-      "channelTitle": "리센느를좋아하세요?",
-      "publishedAt": "2026-12-24T12:30:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/sAsf3VUt5Hw/hqdefault.jpg",
-      "durationSeconds": 23,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "x7Zb4CZsSCg",
-      "title": "[우아즈 zip] 그녀들의 과거 (RESCENE 라이브방송 20261217)",
-      "channelTitle": "비상",
-      "publishedAt": "2026-12-24T12:23:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/x7Zb4CZsSCg/hqdefault.jpg",
-      "durationSeconds": 1682,
-      "format": "long",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "IQE6S8XZ8tg",
-      "title": "SBS 가요대전 레드카펫·무대 3종 | 리센느 오늘 소식 정리(12/24) #리센느 #with #rescene #원이 #리브 #미나미 #메이 #제나",
-      "channelTitle": "리센느 하루",
-      "publishedAt": "2026-12-24T12:23:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/IQE6S8XZ8tg/hqdefault.jpg",
-      "durationSeconds": 15,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "frThOCNN9jI",
-      "title": "리브는 웃는데 삼촌들만 진땀 나는 이유ㅋㅋ",
-      "channelTitle": "희네집",
-      "publishedAt": "2026-12-24T12:17:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/frThOCNN9jI/hqdefault.jpg",
-      "durationSeconds": 39,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "CA_4oxXmkXw",
-      "title": "당당했던 엽떡 리브 시절 모음ㅋㅋ TOP5｜리센느 리브 모먼트",
-      "channelTitle": "웃음츄릅",
-      "publishedAt": "2026-12-24T12:15:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/CA_4oxXmkXw/hqdefault.jpg",
-      "durationSeconds": 49,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "8zDnQ9jTPoU",
-      "title": "스태프 다꾸템 선물에 입꼬리 못 내린 메이",
-      "channelTitle": "숏때리기",
-      "publishedAt": "2026-12-24T12:02:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/8zDnQ9jTPoU/hqdefault.jpg",
-      "durationSeconds": 27,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "KP6d3ijVytg",
-      "title": "룸메 제나보다 튜이드가 메이를 더 잘 안다고?ㅋㅋ #리센느 #메이 #제나",
-      "channelTitle": "숏트리",
-      "publishedAt": "2026-12-24T12:02:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/KP6d3ijVytg/hqdefault.jpg",
-      "durationSeconds": 33,
-      "format": "short",
-      "tags": [
-        "#메이",
-        "#제나"
-      ]
-    },
-    {
-      "id": "hhLNYzA9Uvo",
-      "title": "기차 한 50번은 탔다는 제나, 수서역은요? 🚄 #리센느",
-      "channelTitle": "InasRescenefanshorts",
-      "publishedAt": "2026-12-24T12:00:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/hhLNYzA9Uvo/hqdefault.jpg",
-      "durationSeconds": 25,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "gGo4oVO5l4w",
-      "title": "원이와 까엉이의 첫만남 🐦 #리센느 #제나 #원이",
-      "channelTitle": "리센느입덕기",
-      "publishedAt": "2026-12-24T11:57:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/gGo4oVO5l4w/hqdefault.jpg",
-      "durationSeconds": 68,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "QboWuegiPSM",
-      "title": "20장 풀 언박싱! 리센느 2027 시즌그리팅 'PAGES OF YOUTH' 전 구성 공개 #리센느 #시즌그리팅",
-      "channelTitle": "리센느 인사이드",
-      "publishedAt": "2026-12-24T11:51:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/QboWuegiPSM/hqdefault.jpg",
-      "durationSeconds": 23,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "sxayFcpPbiM",
-      "title": "리센느에서 메이가 최약체인 이유 #메이크리스마스",
-      "channelTitle": "아이돌알려줄개",
-      "publishedAt": "2026-12-24T11:30:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/sxayFcpPbiM/hqdefault.jpg",
-      "durationSeconds": 29,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "hvD4pfRnZdA",
-      "title": "메이 찐빵 리액션 귀여워서 100개라도 사주고싶네",
-      "channelTitle": "리센느비밀일기",
-      "publishedAt": "2026-12-24T11:30:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/hvD4pfRnZdA/hqdefault.jpg",
-      "durationSeconds": 11,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "HnBLvnFuE60",
-      "title": "김나영 봄 내음보다 너를 후렴 음색 비교 하림 vs 제나 vs 윤민수 vs 김나영",
-      "channelTitle": "댓글투표함",
-      "publishedAt": "2026-12-24T11:30:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/HnBLvnFuE60/hqdefault.jpg",
-      "durationSeconds": 58,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "LZNVgLBzKkc",
-      "title": "장윤정이 주목한 아이돌의 트로트 정서주와 다시 겹친 뜻밖의 접점 #정서주 #제나 #초혼 #리센느",
-      "channelTitle": "대한민국 24시",
-      "publishedAt": "2026-12-24T11:30:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/LZNVgLBzKkc/hqdefault.jpg",
-      "durationSeconds": 61,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "y0XJl2gzOwI",
-      "title": "제나가 “빌드업” 하는 동안 원이 눈동자만 보세요 👀 #리센느",
-      "channelTitle": "InasRescenefanshorts",
-      "publishedAt": "2026-12-24T11:24:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/y0XJl2gzOwI/hqdefault.jpg",
-      "durationSeconds": 23,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "yIJWnD2nphg",
-      "title": "이거 가지고 쇼츠 만들지 말라고 하는 리브 #리브 #제나",
-      "channelTitle": "햇살메이",
-      "publishedAt": "2026-12-24T11:20:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/yIJWnD2nphg/hqdefault.jpg",
-      "durationSeconds": 19,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "gCMEbC-mUvA",
-      "title": "리센느 메이·제나, 2027 성인 라인 합동 무대! MBC 가요대제전 #Shorts",
-      "channelTitle": "잠깐, 이 사람",
-      "publishedAt": "2026-12-24T11:20:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/gCMEbC-mUvA/hqdefault.jpg",
-      "durationSeconds": 36,
-      "format": "short",
-      "tags": [
-        "#메이",
-        "#제나"
-      ]
-    },
-    {
-      "id": "TqX1DuU9srg",
-      "title": "애교 부리는 제나 #리센느",
-      "channelTitle": "갸루 야호~",
-      "publishedAt": "2026-12-24T11:17:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/TqX1DuU9srg/hqdefault.jpg",
-      "durationSeconds": 13,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "me7J576roWI",
-      "title": "제나와 메이의 체포하겠어 #RESCENE #리센느",
-      "channelTitle": "리센느어택",
-      "publishedAt": "2026-12-24T11:14:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/me7J576roWI/hqdefault.jpg",
-      "durationSeconds": 22,
-      "format": "short",
-      "tags": [
-        "#메이",
-        "#제나"
-      ]
-    },
-    {
-      "id": "efnN9BmdFvw",
-      "title": "리센느 메이&제나 MZ즈 '꿈을 모아서' 리액션캠 (RESCENE MAY&ZENA MZs 'Just In Love' ReactionCam) #UP코노2",
-      "channelTitle": "SBSKPOP X INKIGAYO",
-      "publishedAt": "2026-12-24T11:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/efnN9BmdFvw/hqdefault.jpg",
-      "durationSeconds": 260,
-      "format": "long",
-      "tags": [
-        "#리센느",
-        "#메이"
-      ]
-    },
-    {
-      "id": "P2a_UPIYa8w",
-      "title": "리센느(RESCENE) - 메이와 제나 X 튜이드 '체포하겠어' | UP코노",
-      "channelTitle": "에브리센느",
-      "publishedAt": "2026-12-24T10:09:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/P2a_UPIYa8w/hqdefault.jpg",
-      "durationSeconds": 50,
-      "format": "short",
-      "tags": [
-        "#리센느"
-      ]
-    },
-    {
-      "id": "UO22pjjaRHw",
-      "title": "프리티 걸 옆에 프리티 걸💗 2026 SBS 가요대전 레드카펫 리센느, 오늘도 아름다우시다. @RESCENE_official  | 얼루어코리아 Allure Korea",
-      "channelTitle": "Allure Korea",
-      "publishedAt": "2026-12-24T10:03:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/UO22pjjaRHw/hqdefault.jpg",
-      "durationSeconds": 17,
-      "format": "short",
-      "tags": [
-        "#리센느"
-      ]
-    },
-    {
-      "id": "Zk9MRhWNq_w",
-      "title": "리센느의 향기로 가득 채운 ‘2026 SBS 가요대전’ 무대!✨ @RESCENE_official  #리센느 #RESCENE #가요대전  | 얼루어코리아 Allure Korea",
-      "channelTitle": "Allure Korea",
-      "publishedAt": "2026-12-24T09:49:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/Zk9MRhWNq_w/hqdefault.jpg",
-      "durationSeconds": 15,
-      "format": "short",
-      "tags": [
-        "#리센느"
-      ]
-    },
-    {
-      "id": "c81rYAgCmLw",
-      "title": "미나미 극락 파트 #리센느",
-      "channelTitle": "리센느상사",
-      "publishedAt": "2026-12-24T09:20:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/c81rYAgCmLw/hqdefault.jpg",
-      "durationSeconds": 10,
-      "format": "short",
-      "tags": [
-        "#리센느"
-      ]
-    },
-    {
-      "id": "IHRby1G7Zts",
-      "title": "규진(kyujin) nmixx &이서(leeseo) ive&미나미(minami) - 주문(mirotic) 동방신기(tvxq) @sbs gayodaejeon 가요대전 261224",
-      "channelTitle": "ruda",
-      "publishedAt": "2026-12-24T09:13:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/IHRby1G7Zts/hqdefault.jpg",
-      "durationSeconds": 186,
-      "format": "long",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "tFvadurcv1Q",
-      "title": "가격보고 깜짝놀란 미나미 귀걸이",
-      "channelTitle": "하이패션",
-      "publishedAt": "2026-12-24T09:08:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/tFvadurcv1Q/hqdefault.jpg",
-      "durationSeconds": 16,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "43zcQZOdgok",
-      "title": "잉크로 장난치지 말랬더니 메이가 다음으로 잡은 것 ㅋㅋ #리센느 #메이 #원이",
-      "channelTitle": "heheaa",
-      "publishedAt": "2026-12-24T09:07:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/43zcQZOdgok/hqdefault.jpg",
-      "durationSeconds": 19,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "hoUwN288YBU",
-      "title": "SBS 가요대전 리센느 With 레전드 무대",
-      "channelTitle": "아이돌zip",
-      "publishedAt": "2026-12-24T09:06:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/hoUwN288YBU/hqdefault.jpg",
-      "durationSeconds": 31,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#메이",
-        "#제나"
-      ]
-    },
-    {
-      "id": "plFuZcEdiw4",
-      "title": "SBS 가요대전 리센느 러브어택 레전드 편곡으로 무대 찢음",
-      "channelTitle": "아이돌zip",
-      "publishedAt": "2026-12-24T09:01:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/plFuZcEdiw4/hqdefault.jpg",
-      "durationSeconds": 34,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "FAnBTwHfqt4",
-      "title": "미나미가 복도를 런웨이로 쓰는 법",
-      "channelTitle": "센느포착",
-      "publishedAt": "2026-12-24T09:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/FAnBTwHfqt4/hqdefault.jpg",
-      "durationSeconds": 17,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "krMtruUEe4M",
-      "title": "리센느 미나미, 변장한 PD님 1초 만에 알아봄ㅋㅋ",
-      "channelTitle": "랭킹딱",
-      "publishedAt": "2026-12-24T09:00:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/krMtruUEe4M/hqdefault.jpg",
-      "durationSeconds": 13,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "88GhIsAmrXY",
-      "title": "롤스로이스 차주 오열해버리는 리뷰원이 TOP5 #리센느 #리센느원이 #원이",
-      "channelTitle": "스타쇼츠go",
-      "publishedAt": "2026-12-24T09:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/88GhIsAmrXY/hqdefault.jpg",
-      "durationSeconds": 129,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "oel9oMN6XVA",
-      "title": "말하기 숙제까지 받던 리센느 제나, 사실 말이 없던 게 아니었습니다",
-      "channelTitle": "리센느 돋보기",
-      "publishedAt": "2026-12-24T09:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/oel9oMN6XVA/hqdefault.jpg",
-      "durationSeconds": 897,
-      "format": "long",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "73PiWPpa5GI",
-      "title": "원이 VS 미나미🔥 엔딩 요정 딱 한 명만 뽑는다면?",
-      "channelTitle": "즐거운한숏",
-      "publishedAt": "2026-12-24T09:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/73PiWPpa5GI/hqdefault.jpg",
-      "durationSeconds": 12,
-      "format": "short",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "w1ISI-5INgM",
-      "title": "삼촌 둘 연수 평가한 원이 \"머리색부터 바꿔요\" #리센느 #원이 #주차연수",
-      "channelTitle": "오늘의 리센느",
-      "publishedAt": "2026-12-24T09:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/w1ISI-5INgM/hqdefault.jpg",
-      "durationSeconds": 46,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "8BIvj5sHK8Y",
-      "title": "컴백 홍보하러 왔다가 너무 솔직해진 원이",
-      "channelTitle": "무슨 일이길래",
-      "publishedAt": "2026-12-24T09:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/8BIvj5sHK8Y/hqdefault.jpg",
-      "durationSeconds": 82,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "ioptDsD3i9U",
-      "title": "인형으로 진실 캐는 제나",
-      "channelTitle": "르센느 리센느",
-      "publishedAt": "2026-12-24T09:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/ioptDsD3i9U/hqdefault.jpg",
-      "durationSeconds": 60,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "G42jD5tj8Do",
-      "title": "떨고 있는 원이를 본 동생들의 표정 #리센느 #원이 #KGMA",
-      "channelTitle": "미나미나미나미",
-      "publishedAt": "2026-12-24T09:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/G42jD5tj8Do/hqdefault.jpg",
-      "durationSeconds": 29,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "zZV9YtGXK9Q",
-      "title": "원이가 미나미를 안아준 이유 리센느 도쿄 국립경기장 직캠 모음",
-      "channelTitle": "썰제작소",
-      "publishedAt": "2026-12-24T09:00:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/zZV9YtGXK9Q/hqdefault.jpg",
-      "durationSeconds": 610,
-      "format": "long",
-      "tags": [
-        "#미나미"
-      ]
-    },
-    {
-      "id": "TWaNv5ZwrfU",
-      "title": "편입생 리브의 유일한 친구, 아이돌로 재회",
-      "channelTitle": "레쓰쎄네",
-      "publishedAt": "2026-12-24T09:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/TWaNv5ZwrfU/hqdefault.jpg",
-      "durationSeconds": 72,
-      "format": "short",
-      "tags": [
-        "#리브"
-      ]
-    },
-    {
-      "id": "TWmKllE7Z_4",
-      "title": "찍으면 안 된다더니 끝나지 않는 까엉 캣워크 #리센느 #제나 #shorts",
-      "channelTitle": "오늘도난까엉이",
-      "publishedAt": "2026-12-24T09:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/TWmKllE7Z_4/hqdefault.jpg",
-      "durationSeconds": 9,
-      "format": "short",
-      "tags": [
-        "#제나"
-      ]
-    },
-    {
-      "id": "3QChqM4As9s",
-      "title": "리브는 마이크만 받았는데 왜 억울해져ㅋㅋ",
-      "channelTitle": "최애한컷",
-      "publishedAt": "2026-12-24T09:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/3QChqM4As9s/hqdefault.jpg",
-      "durationSeconds": 25,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#메이"
-      ]
-    },
-    {
-      "id": "sG1QxA5bPyg",
-      "title": "원이 대만과자 누가크래커 먹짱원짱",
-      "channelTitle": "고짱월드",
-      "publishedAt": "2026-12-24T09:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/sG1QxA5bPyg/hqdefault.jpg",
-      "durationSeconds": 20,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "ySTGH6vI4FQ",
-      "title": "[리센느 원이] 수염도 없이 예언가 흉내 내다 유리창 밖 리브 보고 기겁한 이유 | 리센느 시트콤 #Shorts",
-      "channelTitle": "승지님",
-      "publishedAt": "2026-12-24T09:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/ySTGH6vI4FQ/hqdefault.jpg",
-      "durationSeconds": 40,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "zqOv7AVxU8I",
-      "title": "제나 인생 첫 시구 #리센느 #제나 #원이",
-      "channelTitle": "리센느팬 이슈카드",
-      "publishedAt": "2026-12-24T09:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/zqOv7AVxU8I/hqdefault.jpg",
-      "durationSeconds": 25,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "NUUZdkd155Y",
-      "title": "저순간만큼은손이되고싶어요제발요 #메이 #박지훈",
-      "channelTitle": "지후니만의 메이",
-      "publishedAt": "2026-12-24T09:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/NUUZdkd155Y/hqdefault.jpg",
-      "durationSeconds": 19,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "2qSXBRtLiio",
-      "title": "리센느 l 유튜브 각 잡는 피디님? 당황한 메이 ㅋㅋ",
-      "channelTitle": "행복급행",
-      "publishedAt": "2026-12-24T09:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/2qSXBRtLiio/hqdefault.jpg",
-      "durationSeconds": 67,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "vaGRNAsl8EI",
-      "title": "메이크리스마스 | shorts | RESCENE (리센느) | リセンヌ | 원이  | 리브 | 미나미 | 메이 | 제나 | 이리단 | 리센느닷없이",
-      "channelTitle": "리센느닷없이",
-      "publishedAt": "2026-12-24T08:59:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/vaGRNAsl8EI/hqdefault.jpg",
-      "durationSeconds": 44,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#메이",
-        "#원이",
-        "#제나"
-      ]
-    },
-    {
-      "id": "PL6C2w68IXE",
-      "title": "가요대전에서도 계속되는 메이의 갤럭시 자랑 #리센느 #메이",
-      "channelTitle": "쎈둥이",
-      "publishedAt": "2026-12-24T08:58:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/PL6C2w68IXE/hqdefault.jpg",
-      "durationSeconds": 46,
-      "format": "short",
-      "tags": [
-        "#메이"
-      ]
-    },
-    {
-      "id": "u5EjZD0twVI",
-      "title": "어디든 좋으니까 일단 데려가달라는 리센느 멤버들 ㅋ",
-      "channelTitle": "아리플",
-      "publishedAt": "2026-12-24T08:56:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/u5EjZD0twVI/hqdefault.jpg",
-      "durationSeconds": 28,
-      "format": "short",
-      "tags": [
-        "#미나미",
-        "#제나"
-      ]
-    },
-    {
-      "id": "0VfYucQCvgA",
-      "title": "원이의 이름이 붙었을까? #shorts",
-      "channelTitle": "울워이 (리센느 원이 RESCENE)",
-      "publishedAt": "2026-12-24T08:55:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/0VfYucQCvgA/hqdefault.jpg",
-      "durationSeconds": 14,
-      "format": "short",
-      "tags": [
-        "#원이"
-      ]
-    },
-    {
-      "id": "a7llQx3RqsI",
-      "title": "[리센느] 9초 리브의 디테일, 19초 메이의 과정 #리센느#리브#LIV#메이#MAY#리트와메트#리센느#with#リセンヌ#KGMA비하인드#KGMAbehind",
-      "channelTitle": "이모최애",
-      "publishedAt": "2026-12-24T08:55:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/a7llQx3RqsI/hqdefault.jpg",
-      "durationSeconds": 29,
-      "format": "short",
-      "tags": [
-        "#리브",
-        "#메이"
       ]
     }
   ]
